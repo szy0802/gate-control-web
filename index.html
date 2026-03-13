@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>水闸门控制</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>水闸门控制</h1>
+
+        <div class="controls">
+            <button id="btnConnect">连接 EMQX</button>
+            <button id="btnUp">上升</button>
+            <button id="btnStop">停止</button>
+            <button id="btnDown">下降</button>
+        </div>
+
+        <div class="status">
+            <p>连接状态：<span id="connStatus">未连接</span></p>
+            <p>日志：</p>
+            <pre id="log"></pre>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
